@@ -1,16 +1,26 @@
-## Hi there 👋
+# Saad Mughal
 
-<!--
-**sedmugen/sedmugen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student and developer based in Lahore, Pakistan.
 
-Here are some ideas to get you started:
+I build software across **full-stack development, desktop applications, and game development**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working on:
+- **Bench** - a cross-platform productivity app built with Tauri, TypeScript, and Rust.
+
+### Tools I use
+
+**Languages:** C#, C++, Python, JavaScript, TypeScript, Rust, GDScript, SQL
+
+**Development:** Unity, Godot, React, Node.js, Spring Boot, FastAPI, Tauri
+
+**Databases & DevOps:** PostgreSQL, MongoDB, MySQL, Docker, Git, GitHub Actions
+
+**Design:** Blender, Figma, Framer
+
+### Contact
+
+- Email: saadmughal321@gmail.com
+- LinkedIn: https://linkedin.com/in/saadmughal321
+- Portfolio: https://behance.net/sedmugen
+- GitHub: https://github.com/sedmugen
+- Games: https://sedmugen.itch.io
