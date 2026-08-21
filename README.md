@@ -21,5 +21,6 @@ Currently working on:
 
 - Email: saadmughal321@gmail.com
 - LinkedIn: https://linkedin.com/in/saadmughal321
+- Portfolio: https://sedmugen.vercel.app
 - Behance: https://behance.net/sedmugen
 - Games: https://sedmugen.itch.io
